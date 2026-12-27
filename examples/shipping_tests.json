@@ -1,0 +1,5 @@
+[
+    {"weight": 1, "expected": 10},
+    {"weight": 5, "expected": 20},
+    {"weight": 0, "expected": "ValueError"}
+]
