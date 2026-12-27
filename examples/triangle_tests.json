@@ -1,0 +1,8 @@
+{
+    "target": "triangle",
+    "tests": [
+        {"a": 1, "b": 2, "c": 3, "expected": "ValueError"},
+        {"a": 3, "b": 3, "c": 3, "expected": "equilateral"},
+        {"a": 5, "b": 4, "c": 5, "expected": "isosceles"}
+    ]
+}

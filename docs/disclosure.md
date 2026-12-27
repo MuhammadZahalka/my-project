@@ -22,3 +22,4 @@ The format, with an example (copy the shape, not the words):
 ## My log
 
 - W02 · ChatGPT (GPT-6) · Used for: drafting my AI Software Testing Agent proposal and helping with GitHub setup Checked by: reviewing the proposal, verifying the merged pull request, and running all 12 tests successfully
+- W09 · ChatGPT and Gemini 3.1 Flash-Lite · Used for: developing the simulator, implementing the AI testing agent, generating test cases, debugging, designing baseline algorithms and conducting comparative experiments · Checked by: reviewing the implementation, executing the simulator, running 44 automated tests, verifying experimental results and retrying incomplete API requests.

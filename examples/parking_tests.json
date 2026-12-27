@@ -1,0 +1,8 @@
+{
+    "target": "parking",
+    "tests": [
+        {"hours": 1.1, "expected": 10},
+        {"hours": 10, "expected": 30},
+        {"hours": 24, "expected": 30}
+    ]
+}
