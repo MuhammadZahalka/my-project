@@ -1,28 +1,33 @@
-from math import isfinite
-from time import perf_counter
-from coverage import Coverage
+
 import json
 import sys
+
+from math import isfinite
+from time import perf_counter
 from pathlib import Path
+from coverage import Coverage
 
-from simulator.shipping import shipping_cost
-from simulator.mutants import mutant_1, mutant_2, mutant_3
+from simulator.targets import TARGETS
 
 
-def run_function(function, weight):
+def run_function(function, *args):
     try:
-        return function(weight)
+        return function(*args)
     except ValueError:
         return "ValueError"
 
-def measure_coverage(test_cases):
+
+def measure_coverage(test_cases, target="shipping"):
     if not test_cases:
         return {
             "statement_coverage": 0.0,
             "branch_coverage": 0.0,
         }
 
-    source = str(Path(__file__).with_name("shipping.py").resolve())
+    function = TARGETS[target]["function"]
+    parameters = TARGETS[target]["parameters"]
+
+    source = str(Path(function.__code__.co_filename).resolve())
 
     cov = Coverage(
         branch=True,
@@ -32,14 +37,15 @@ def measure_coverage(test_cases):
 
     with cov.collect():
         for test in test_cases:
-            run_function(shipping_cost, test["weight"])
+            args = [test[name] for name in parameters]
+            run_function(function, *args)
 
     _, statements, _, missing, _ = cov.analysis2(source)
 
-    # Measure the function body, excluding its definition line.
-    statements = set(statements)
-    statements.discard(shipping_cost.__code__.co_firstlineno)
-
+    statements = {
+    line for line in statements
+    if line > function.__code__.co_firstlineno
+    }
     executed = statements - set(missing)
 
     statement_coverage = 100 * len(executed) / len(statements)
@@ -48,64 +54,88 @@ def measure_coverage(test_cases):
     total_branches = sum(total for total, taken in branches.values())
     covered_branches = sum(taken for total, taken in branches.values())
 
-    branch_coverage = 100 * covered_branches / total_branches
+    branch_coverage = (
+        100 * covered_branches / total_branches
+        if total_branches else 100.0
+    )
 
     return {
         "statement_coverage": round(statement_coverage, 2),
         "branch_coverage": round(branch_coverage, 2),
     }
 
-def validate_test_cases(test_cases):
+
+def validate_test_cases(test_cases, target="shipping"):
+    if target not in TARGETS:
+        raise ValueError(f"Unknown target: {target}")
+
     if not isinstance(test_cases, list):
         raise ValueError("Test cases must be a list")
+
+    parameters = TARGETS[target]["parameters"]
 
     for index, test in enumerate(test_cases):
         if not isinstance(test, dict):
             raise ValueError(f"Test {index}: must be an object")
 
-        if "weight" not in test or "expected" not in test:
+        for name in parameters:
+            if name not in test:
+                raise ValueError(f"Test {index}: missing required fields")
+
+            value = test[name]
+
+            if type(value) not in (int, float):
+                raise ValueError(f"Test {index}: {name} must be numeric")
+
+            if isinstance(value, float) and not isfinite(value):
+                raise ValueError(f"Test {index}: {name} must be finite")
+
+        if "expected" not in test:
             raise ValueError(f"Test {index}: missing required fields")
 
-        weight = test["weight"]
         expected = test["expected"]
 
-        if type(weight) not in (int, float):
-            raise ValueError(f"Test {index}: weight must be numeric")
+        if target == "triangle":
+            if expected not in (
+                "equilateral",
+                "isosceles",
+                "scalene",
+                "ValueError",
+            ):
+                raise ValueError(f"Test {index}: invalid expected output")
 
-        if isinstance(weight, float) and not isfinite(weight):
-            raise ValueError(f"Test {index}: weight must be finite")
-
-        if type(expected) is not int and expected != "ValueError":
+        elif type(expected) is not int and expected != "ValueError":
             raise ValueError(f"Test {index}: invalid expected output")
 
-def evaluate(test_cases):
-    validate_test_cases(test_cases)
+
+def evaluate(test_cases, target="shipping"):
+    validate_test_cases(test_cases, target)
+
+    function = TARGETS[target]["function"]
+    parameters = TARGETS[target]["parameters"]
+    mutants = TARGETS[target]["mutants"]
 
     valid_tests = []
     invalid_tests = []
 
     for test in test_cases:
-        actual = run_function(shipping_cost, test["weight"])
+        args = [test[name] for name in parameters]
+        actual = run_function(function, *args)
 
         if actual == test["expected"]:
             valid_tests.append(test)
         else:
             invalid_tests.append(test)
 
-    mutants = {
-        "mutant_1": mutant_1,
-        "mutant_2": mutant_2,
-        "mutant_3": mutant_3,
-    }
-
     detected = []
 
-    for name, function in mutants.items():
+    for index, mutant in enumerate(mutants, start=1):
         for test in valid_tests:
-            actual = run_function(function, test["weight"])
+            args = [test[name] for name in parameters]
+            actual = run_function(mutant, *args)
 
             if actual != test["expected"]:
-                detected.append(name)
+                detected.append(f"mutant_{index}")
                 break
 
     return {
@@ -116,19 +146,25 @@ def evaluate(test_cases):
         "detected_bugs": len(detected),
         "detected_mutants": detected,
         "mutation_score": 100 * len(detected) / len(mutants),
-        **measure_coverage(valid_tests),
+        **measure_coverage(valid_tests, target),
     }
 
 
 if __name__ == "__main__":
-    test_cases = json.loads(Path(sys.argv[1]).read_text())
+    data = json.loads(Path(sys.argv[1]).read_text())
+
+    if isinstance(data, dict):
+        target = data["target"]
+        test_cases = data["tests"]
+    else:
+        target = "shipping"
+        test_cases = data
 
     start = perf_counter()
-    result = evaluate(test_cases)
-    end = perf_counter()
+    result = evaluate(test_cases, target)
 
     result["evaluation_time_ms"] = round(
-        (end - start) * 1000, 3
+        (perf_counter() - start) * 1000, 3
     )
 
     print(json.dumps(result, indent=2))

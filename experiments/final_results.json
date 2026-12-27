@@ -1,0 +1,1356 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "test_budget": 3,
+  "ai_iteration_budget": 3,
+  "runs": [
+    {
+      "target": "shipping",
+      "run": 1,
+      "seed_start": 42,
+      "results": {
+        "random": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 0,
+          "detected_mutants": [],
+          "mutation_score": 0.0,
+          "statement_coverage": 77.78,
+          "branch_coverage": 75.0,
+          "completed_rounds": 3,
+          "execution_time_seconds": 0.0179932500468567
+        },
+        "boundary": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 3,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2",
+            "mutant_3"
+          ],
+          "mutation_score": 100.0,
+          "statement_coverage": 66.67,
+          "branch_coverage": 62.5,
+          "completed_rounds": 1,
+          "execution_time_seconds": 0.00341945793479681
+        },
+        "ai_agent": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 77.78,
+          "branch_coverage": 75.0,
+          "evaluation_time_ms": 13.638,
+          "completed_rounds": 3,
+          "attempted_rounds": 3,
+          "execution_time_seconds": 7.600593790994026
+        }
+      }
+    },
+    {
+      "target": "shipping",
+      "run": 2,
+      "seed_start": 45,
+      "results": {
+        "random": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 0,
+          "detected_mutants": [],
+          "mutation_score": 0.0,
+          "statement_coverage": 77.78,
+          "branch_coverage": 75.0,
+          "completed_rounds": 3,
+          "execution_time_seconds": 0.02027924999129027
+        },
+        "boundary": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 3,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2",
+            "mutant_3"
+          ],
+          "mutation_score": 100.0,
+          "statement_coverage": 66.67,
+          "branch_coverage": 62.5,
+          "completed_rounds": 1,
+          "execution_time_seconds": 0.003443917026743293
+        },
+        "ai_agent": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_2",
+            "mutant_3"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 77.78,
+          "branch_coverage": 75.0,
+          "evaluation_time_ms": 15.974,
+          "completed_rounds": 3,
+          "attempted_rounds": 3,
+          "execution_time_seconds": 5.0069934169296175
+        }
+      },
+      "previous_attempts": [
+        {
+          "random": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 0,
+            "detected_mutants": [],
+            "mutation_score": 0.0,
+            "statement_coverage": 77.78,
+            "branch_coverage": 75.0,
+            "completed_rounds": 3,
+            "execution_time_seconds": 0.020676499931141734
+          },
+          "boundary": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 3,
+            "detected_mutants": [
+              "mutant_1",
+              "mutant_2",
+              "mutant_3"
+            ],
+            "mutation_score": 100.0,
+            "statement_coverage": 66.67,
+            "branch_coverage": 62.5,
+            "completed_rounds": 1,
+            "execution_time_seconds": 0.005310417036525905
+          },
+          "ai_agent": {
+            "completed_rounds": 0,
+            "attempted_rounds": 1,
+            "error": "504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+            "execution_time_seconds": 29.931686333962716
+          }
+        }
+      ]
+    },
+    {
+      "target": "shipping",
+      "run": 3,
+      "seed_start": 48,
+      "results": {
+        "random": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 0,
+          "detected_mutants": [],
+          "mutation_score": 0.0,
+          "statement_coverage": 77.78,
+          "branch_coverage": 75.0,
+          "completed_rounds": 3,
+          "execution_time_seconds": 0.025320832966826856
+        },
+        "boundary": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 3,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2",
+            "mutant_3"
+          ],
+          "mutation_score": 100.0,
+          "statement_coverage": 66.67,
+          "branch_coverage": 62.5,
+          "completed_rounds": 1,
+          "execution_time_seconds": 0.004813457955606282
+        },
+        "ai_agent": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 3,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2",
+            "mutant_3"
+          ],
+          "mutation_score": 100.0,
+          "statement_coverage": 66.67,
+          "branch_coverage": 62.5,
+          "evaluation_time_ms": 13.267,
+          "completed_rounds": 3,
+          "attempted_rounds": 3,
+          "execution_time_seconds": 2.4446320419665426
+        }
+      }
+    },
+    {
+      "target": "shipping",
+      "run": 4,
+      "seed_start": 51,
+      "results": {
+        "random": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 0,
+          "detected_mutants": [],
+          "mutation_score": 0.0,
+          "statement_coverage": 77.78,
+          "branch_coverage": 75.0,
+          "completed_rounds": 3,
+          "execution_time_seconds": 0.020093792001716793
+        },
+        "boundary": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 3,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2",
+            "mutant_3"
+          ],
+          "mutation_score": 100.0,
+          "statement_coverage": 66.67,
+          "branch_coverage": 62.5,
+          "completed_rounds": 1,
+          "execution_time_seconds": 0.005192958051338792
+        },
+        "ai_agent": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 77.78,
+          "branch_coverage": 75.0,
+          "evaluation_time_ms": 13.949,
+          "completed_rounds": 3,
+          "attempted_rounds": 3,
+          "execution_time_seconds": 2.2278295420110226
+        }
+      }
+    },
+    {
+      "target": "shipping",
+      "run": 5,
+      "seed_start": 54,
+      "results": {
+        "random": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 0,
+          "detected_mutants": [],
+          "mutation_score": 0.0,
+          "statement_coverage": 77.78,
+          "branch_coverage": 75.0,
+          "completed_rounds": 3,
+          "execution_time_seconds": 0.01971450005657971
+        },
+        "boundary": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 3,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2",
+            "mutant_3"
+          ],
+          "mutation_score": 100.0,
+          "statement_coverage": 66.67,
+          "branch_coverage": 62.5,
+          "completed_rounds": 1,
+          "execution_time_seconds": 0.005361167015507817
+        },
+        "ai_agent": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 3,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2",
+            "mutant_3"
+          ],
+          "mutation_score": 100.0,
+          "statement_coverage": 66.67,
+          "branch_coverage": 62.5,
+          "evaluation_time_ms": 13.299,
+          "completed_rounds": 3,
+          "attempted_rounds": 3,
+          "execution_time_seconds": 2.4349556249799207
+        }
+      }
+    },
+    {
+      "target": "parking",
+      "run": 1,
+      "seed_start": 42,
+      "results": {
+        "random": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 100.0,
+          "branch_coverage": 100.0,
+          "completed_rounds": 3,
+          "execution_time_seconds": 0.017481290968135
+        },
+        "boundary": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_2",
+            "mutant_3"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 66.67,
+          "branch_coverage": 50.0,
+          "completed_rounds": 1,
+          "execution_time_seconds": 0.004696291056461632
+        },
+        "ai_agent": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 3,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2",
+            "mutant_3"
+          ],
+          "mutation_score": 100.0,
+          "statement_coverage": 100.0,
+          "branch_coverage": 100.0,
+          "evaluation_time_ms": 13.479,
+          "completed_rounds": 3,
+          "attempted_rounds": 3,
+          "execution_time_seconds": 2.844421208021231
+        }
+      }
+    },
+    {
+      "target": "parking",
+      "run": 2,
+      "seed_start": 45,
+      "results": {
+        "random": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 66.67,
+          "branch_coverage": 50.0,
+          "completed_rounds": 3,
+          "execution_time_seconds": 0.019181125098839402
+        },
+        "boundary": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_2",
+            "mutant_3"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 66.67,
+          "branch_coverage": 50.0,
+          "completed_rounds": 1,
+          "execution_time_seconds": 0.005041208933107555
+        },
+        "ai_agent": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 100.0,
+          "branch_coverage": 100.0,
+          "evaluation_time_ms": 11.521,
+          "completed_rounds": 3,
+          "attempted_rounds": 3,
+          "execution_time_seconds": 2.632440665969625
+        }
+      }
+    },
+    {
+      "target": "parking",
+      "run": 3,
+      "seed_start": 48,
+      "results": {
+        "random": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 100.0,
+          "branch_coverage": 100.0,
+          "completed_rounds": 3,
+          "execution_time_seconds": 0.023095124983228743
+        },
+        "boundary": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_2",
+            "mutant_3"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 66.67,
+          "branch_coverage": 50.0,
+          "completed_rounds": 1,
+          "execution_time_seconds": 0.005528125097043812
+        },
+        "ai_agent": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_2",
+            "mutant_3"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 66.67,
+          "branch_coverage": 50.0,
+          "evaluation_time_ms": 13.238,
+          "completed_rounds": 3,
+          "attempted_rounds": 3,
+          "execution_time_seconds": 5.275126542081125
+        }
+      }
+    },
+    {
+      "target": "parking",
+      "run": 4,
+      "seed_start": 51,
+      "results": {
+        "random": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 66.67,
+          "branch_coverage": 50.0,
+          "completed_rounds": 3,
+          "execution_time_seconds": 0.018561249948106706
+        },
+        "boundary": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_2",
+            "mutant_3"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 66.67,
+          "branch_coverage": 50.0,
+          "completed_rounds": 1,
+          "execution_time_seconds": 0.0048900420079007745
+        },
+        "ai_agent": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_2",
+            "mutant_3"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 66.67,
+          "branch_coverage": 50.0,
+          "evaluation_time_ms": 13.783,
+          "completed_rounds": 3,
+          "attempted_rounds": 3,
+          "execution_time_seconds": 2.353778999997303
+        }
+      }
+    },
+    {
+      "target": "parking",
+      "run": 5,
+      "seed_start": 54,
+      "results": {
+        "random": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 66.67,
+          "branch_coverage": 50.0,
+          "completed_rounds": 3,
+          "execution_time_seconds": 0.01818120793905109
+        },
+        "boundary": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_2",
+            "mutant_3"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 66.67,
+          "branch_coverage": 50.0,
+          "completed_rounds": 1,
+          "execution_time_seconds": 0.0034148329868912697
+        },
+        "ai_agent": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_2",
+            "mutant_3"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 66.67,
+          "branch_coverage": 50.0,
+          "evaluation_time_ms": 13.057,
+          "completed_rounds": 3,
+          "attempted_rounds": 3,
+          "execution_time_seconds": 2.675594624946825
+        }
+      },
+      "previous_attempts": [
+        {
+          "random": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 2,
+            "detected_mutants": [
+              "mutant_1",
+              "mutant_2"
+            ],
+            "mutation_score": 66.66666666666667,
+            "statement_coverage": 66.67,
+            "branch_coverage": 50.0,
+            "completed_rounds": 3,
+            "execution_time_seconds": 0.02226779202464968
+          },
+          "boundary": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 2,
+            "detected_mutants": [
+              "mutant_2",
+              "mutant_3"
+            ],
+            "mutation_score": 66.66666666666667,
+            "statement_coverage": 66.67,
+            "branch_coverage": 50.0,
+            "completed_rounds": 1,
+            "execution_time_seconds": 0.005417749984189868
+          },
+          "ai_agent": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 2,
+            "detected_mutants": [
+              "mutant_2",
+              "mutant_3"
+            ],
+            "mutation_score": 66.66666666666667,
+            "statement_coverage": 66.67,
+            "branch_coverage": 50.0,
+            "evaluation_time_ms": 13.067,
+            "completed_rounds": 2,
+            "attempted_rounds": 3,
+            "execution_time_seconds": 1.86645279196091
+          }
+        },
+        {
+          "random": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 2,
+            "detected_mutants": [
+              "mutant_1",
+              "mutant_2"
+            ],
+            "mutation_score": 66.66666666666667,
+            "statement_coverage": 66.67,
+            "branch_coverage": 50.0,
+            "completed_rounds": 3,
+            "execution_time_seconds": 0.039501292048953474
+          },
+          "boundary": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 2,
+            "detected_mutants": [
+              "mutant_2",
+              "mutant_3"
+            ],
+            "mutation_score": 66.66666666666667,
+            "statement_coverage": 66.67,
+            "branch_coverage": 50.0,
+            "completed_rounds": 1,
+            "execution_time_seconds": 0.006544375093653798
+          },
+          "ai_agent": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 0,
+            "detected_mutants": [],
+            "mutation_score": 0.0,
+            "statement_coverage": 100.0,
+            "branch_coverage": 100.0,
+            "evaluation_time_ms": 14.455,
+            "completed_rounds": 1,
+            "attempted_rounds": 2,
+            "execution_time_seconds": 31.065439042053185
+          }
+        }
+      ]
+    },
+    {
+      "target": "triangle",
+      "run": 1,
+      "seed_start": 42,
+      "results": {
+        "random": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 1,
+          "detected_mutants": [
+            "mutant_1"
+          ],
+          "mutation_score": 33.333333333333336,
+          "statement_coverage": 77.78,
+          "branch_coverage": 75.0,
+          "completed_rounds": 3,
+          "execution_time_seconds": 0.03618587495293468
+        },
+        "boundary": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 66.67,
+          "branch_coverage": 62.5,
+          "completed_rounds": 1,
+          "execution_time_seconds": 0.006437417003326118
+        },
+        "ai_agent": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 77.78,
+          "branch_coverage": 75.0,
+          "evaluation_time_ms": 16.377,
+          "completed_rounds": 3,
+          "attempted_rounds": 3,
+          "execution_time_seconds": 16.73351120809093
+        }
+      },
+      "previous_attempts": [
+        {
+          "random": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 1,
+            "detected_mutants": [
+              "mutant_1"
+            ],
+            "mutation_score": 33.333333333333336,
+            "statement_coverage": 77.78,
+            "branch_coverage": 75.0,
+            "completed_rounds": 3,
+            "execution_time_seconds": 0.0338341249153018
+          },
+          "boundary": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 2,
+            "detected_mutants": [
+              "mutant_1",
+              "mutant_2"
+            ],
+            "mutation_score": 66.66666666666667,
+            "statement_coverage": 66.67,
+            "branch_coverage": 62.5,
+            "completed_rounds": 1,
+            "execution_time_seconds": 0.00773341697640717
+          },
+          "ai_agent": {
+            "completed_rounds": 0,
+            "attempted_rounds": 1,
+            "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 55.989128824s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '55s'}]}}",
+            "execution_time_seconds": 0.23939162504393607
+          }
+        },
+        {
+          "random": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 1,
+            "detected_mutants": [
+              "mutant_1"
+            ],
+            "mutation_score": 33.333333333333336,
+            "statement_coverage": 77.78,
+            "branch_coverage": 75.0,
+            "completed_rounds": 3,
+            "execution_time_seconds": 0.03546470799483359
+          },
+          "boundary": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 2,
+            "detected_mutants": [
+              "mutant_1",
+              "mutant_2"
+            ],
+            "mutation_score": 66.66666666666667,
+            "statement_coverage": 66.67,
+            "branch_coverage": 62.5,
+            "completed_rounds": 1,
+            "execution_time_seconds": 0.004995625000447035
+          },
+          "ai_agent": {
+            "completed_rounds": 0,
+            "attempted_rounds": 1,
+            "error": "504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+            "execution_time_seconds": 30.050426417030394
+          }
+        }
+      ]
+    },
+    {
+      "target": "triangle",
+      "run": 2,
+      "seed_start": 45,
+      "results": {
+        "random": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 1,
+          "detected_mutants": [
+            "mutant_1"
+          ],
+          "mutation_score": 33.333333333333336,
+          "statement_coverage": 77.78,
+          "branch_coverage": 75.0,
+          "completed_rounds": 3,
+          "execution_time_seconds": 0.03890033392235637
+        },
+        "boundary": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 66.67,
+          "branch_coverage": 62.5,
+          "completed_rounds": 1,
+          "execution_time_seconds": 0.006852250080555677
+        },
+        "ai_agent": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 77.78,
+          "branch_coverage": 75.0,
+          "evaluation_time_ms": 14.511,
+          "completed_rounds": 3,
+          "attempted_rounds": 3,
+          "execution_time_seconds": 5.0514964170288295
+        }
+      },
+      "previous_attempts": [
+        {
+          "random": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 1,
+            "detected_mutants": [
+              "mutant_1"
+            ],
+            "mutation_score": 33.333333333333336,
+            "statement_coverage": 77.78,
+            "branch_coverage": 75.0,
+            "completed_rounds": 3,
+            "execution_time_seconds": 0.030153792002238333
+          },
+          "boundary": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 2,
+            "detected_mutants": [
+              "mutant_1",
+              "mutant_2"
+            ],
+            "mutation_score": 66.66666666666667,
+            "statement_coverage": 66.67,
+            "branch_coverage": 62.5,
+            "completed_rounds": 1,
+            "execution_time_seconds": 0.006038624909706414
+          },
+          "ai_agent": {
+            "completed_rounds": 0,
+            "attempted_rounds": 1,
+            "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 55.635371874s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '55s'}]}}",
+            "execution_time_seconds": 0.3157358340686187
+          }
+        },
+        {
+          "random": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 1,
+            "detected_mutants": [
+              "mutant_1"
+            ],
+            "mutation_score": 33.333333333333336,
+            "statement_coverage": 77.78,
+            "branch_coverage": 75.0,
+            "completed_rounds": 3,
+            "execution_time_seconds": 0.03618262498639524
+          },
+          "boundary": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 2,
+            "detected_mutants": [
+              "mutant_1",
+              "mutant_2"
+            ],
+            "mutation_score": 66.66666666666667,
+            "statement_coverage": 66.67,
+            "branch_coverage": 62.5,
+            "completed_rounds": 1,
+            "execution_time_seconds": 0.006584917078725994
+          },
+          "ai_agent": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 2,
+            "detected_mutants": [
+              "mutant_1",
+              "mutant_2"
+            ],
+            "mutation_score": 66.66666666666667,
+            "statement_coverage": 77.78,
+            "branch_coverage": 75.0,
+            "evaluation_time_ms": 13.881,
+            "completed_rounds": 2,
+            "attempted_rounds": 3,
+            "execution_time_seconds": 32.16152062499896
+          }
+        }
+      ]
+    },
+    {
+      "target": "triangle",
+      "run": 3,
+      "seed_start": 48,
+      "results": {
+        "random": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 1,
+          "detected_mutants": [
+            "mutant_3"
+          ],
+          "mutation_score": 33.333333333333336,
+          "statement_coverage": 66.67,
+          "branch_coverage": 62.5,
+          "completed_rounds": 3,
+          "execution_time_seconds": 0.027035375009290874
+        },
+        "boundary": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 66.67,
+          "branch_coverage": 62.5,
+          "completed_rounds": 1,
+          "execution_time_seconds": 0.005156459053978324
+        },
+        "ai_agent": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 77.78,
+          "branch_coverage": 75.0,
+          "evaluation_time_ms": 13.112,
+          "completed_rounds": 3,
+          "attempted_rounds": 3,
+          "execution_time_seconds": 8.388255874975584
+        }
+      },
+      "previous_attempts": [
+        {
+          "random": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 1,
+            "detected_mutants": [
+              "mutant_3"
+            ],
+            "mutation_score": 33.333333333333336,
+            "statement_coverage": 66.67,
+            "branch_coverage": 62.5,
+            "completed_rounds": 3,
+            "execution_time_seconds": 0.02822429104708135
+          },
+          "boundary": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 2,
+            "detected_mutants": [
+              "mutant_1",
+              "mutant_2"
+            ],
+            "mutation_score": 66.66666666666667,
+            "statement_coverage": 66.67,
+            "branch_coverage": 62.5,
+            "completed_rounds": 1,
+            "execution_time_seconds": 0.005846209009177983
+          },
+          "ai_agent": {
+            "completed_rounds": 0,
+            "attempted_rounds": 1,
+            "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 55.356201624s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '55s'}]}}",
+            "execution_time_seconds": 0.24651666707359254
+          }
+        }
+      ]
+    },
+    {
+      "target": "triangle",
+      "run": 4,
+      "seed_start": 51,
+      "results": {
+        "random": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 1,
+          "detected_mutants": [
+            "mutant_1"
+          ],
+          "mutation_score": 33.333333333333336,
+          "statement_coverage": 66.67,
+          "branch_coverage": 62.5,
+          "completed_rounds": 3,
+          "execution_time_seconds": 0.027813500026240945
+        },
+        "boundary": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 66.67,
+          "branch_coverage": 62.5,
+          "completed_rounds": 1,
+          "execution_time_seconds": 0.005525583052076399
+        },
+        "ai_agent": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 77.78,
+          "branch_coverage": 75.0,
+          "evaluation_time_ms": 12.846,
+          "completed_rounds": 3,
+          "attempted_rounds": 3,
+          "execution_time_seconds": 2.396126125007868
+        }
+      },
+      "previous_attempts": [
+        {
+          "random": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 1,
+            "detected_mutants": [
+              "mutant_1"
+            ],
+            "mutation_score": 33.333333333333336,
+            "statement_coverage": 66.67,
+            "branch_coverage": 62.5,
+            "completed_rounds": 3,
+            "execution_time_seconds": 0.03471625002566725
+          },
+          "boundary": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 2,
+            "detected_mutants": [
+              "mutant_1",
+              "mutant_2"
+            ],
+            "mutation_score": 66.66666666666667,
+            "statement_coverage": 66.67,
+            "branch_coverage": 62.5,
+            "completed_rounds": 1,
+            "execution_time_seconds": 0.006448333035223186
+          },
+          "ai_agent": {
+            "completed_rounds": 0,
+            "attempted_rounds": 1,
+            "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 54.96463965s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.1-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '54s'}]}}",
+            "execution_time_seconds": 0.34712770802434534
+          }
+        }
+      ]
+    },
+    {
+      "target": "triangle",
+      "run": 5,
+      "seed_start": 54,
+      "results": {
+        "random": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 1,
+          "detected_mutants": [
+            "mutant_1"
+          ],
+          "mutation_score": 33.333333333333336,
+          "statement_coverage": 77.78,
+          "branch_coverage": 75.0,
+          "completed_rounds": 3,
+          "execution_time_seconds": 0.02839366695843637
+        },
+        "boundary": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 66.67,
+          "branch_coverage": 62.5,
+          "completed_rounds": 1,
+          "execution_time_seconds": 0.00566633406560868
+        },
+        "ai_agent": {
+          "total_tests": 3,
+          "valid_tests": 3,
+          "invalid_tests": 0,
+          "total_bugs": 3,
+          "detected_bugs": 2,
+          "detected_mutants": [
+            "mutant_1",
+            "mutant_2"
+          ],
+          "mutation_score": 66.66666666666667,
+          "statement_coverage": 66.67,
+          "branch_coverage": 62.5,
+          "evaluation_time_ms": 14.041,
+          "completed_rounds": 3,
+          "attempted_rounds": 3,
+          "execution_time_seconds": 3.1149223749525845
+        }
+      },
+      "previous_attempts": [
+        {
+          "random": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 1,
+            "detected_mutants": [
+              "mutant_1"
+            ],
+            "mutation_score": 33.333333333333336,
+            "statement_coverage": 77.78,
+            "branch_coverage": 75.0,
+            "completed_rounds": 3,
+            "execution_time_seconds": 0.025592834106646478
+          },
+          "boundary": {
+            "total_tests": 3,
+            "valid_tests": 3,
+            "invalid_tests": 0,
+            "total_bugs": 3,
+            "detected_bugs": 2,
+            "detected_mutants": [
+              "mutant_1",
+              "mutant_2"
+            ],
+            "mutation_score": 66.66666666666667,
+            "statement_coverage": 66.67,
+            "branch_coverage": 62.5,
+            "completed_rounds": 1,
+            "execution_time_seconds": 0.005554917035624385
+          },
+          "ai_agent": {
+            "completed_rounds": 0,
+            "attempted_rounds": 1,
+            "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.1-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 54.702462572s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.1-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '54s'}]}}",
+            "execution_time_seconds": 0.2304968750104308
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "shipping": {
+      "complete_runs": 5,
+      "incomplete_runs": 0,
+      "random": {
+        "mutation_score": 0.0,
+        "statement_coverage": 77.78,
+        "branch_coverage": 75.0,
+        "execution_time_seconds": 0.0207
+      },
+      "boundary": {
+        "mutation_score": 100.0,
+        "statement_coverage": 66.67,
+        "branch_coverage": 62.5,
+        "execution_time_seconds": 0.0044
+      },
+      "ai_agent": {
+        "mutation_score": 80.0,
+        "statement_coverage": 73.336,
+        "branch_coverage": 70.0,
+        "execution_time_seconds": 3.943
+      }
+    },
+    "parking": {
+      "complete_runs": 5,
+      "incomplete_runs": 0,
+      "random": {
+        "mutation_score": 66.6667,
+        "statement_coverage": 80.002,
+        "branch_coverage": 70.0,
+        "execution_time_seconds": 0.0193
+      },
+      "boundary": {
+        "mutation_score": 66.6667,
+        "statement_coverage": 66.67,
+        "branch_coverage": 50.0,
+        "execution_time_seconds": 0.0047
+      },
+      "ai_agent": {
+        "mutation_score": 73.3333,
+        "statement_coverage": 80.002,
+        "branch_coverage": 70.0,
+        "execution_time_seconds": 3.1563
+      }
+    },
+    "triangle": {
+      "complete_runs": 5,
+      "incomplete_runs": 0,
+      "random": {
+        "mutation_score": 33.3333,
+        "statement_coverage": 73.336,
+        "branch_coverage": 70.0,
+        "execution_time_seconds": 0.0317
+      },
+      "boundary": {
+        "mutation_score": 66.6667,
+        "statement_coverage": 66.67,
+        "branch_coverage": 62.5,
+        "execution_time_seconds": 0.0059
+      },
+      "ai_agent": {
+        "mutation_score": 66.6667,
+        "statement_coverage": 75.558,
+        "branch_coverage": 72.5,
+        "execution_time_seconds": 7.1369
+      }
+    }
+  }
+}

@@ -1,62 +1,150 @@
-# My course project
+# AI Software Testing Agent
 
-This repository holds your project for **00560413 AI Fluency and Agentic Methods for
-Engineers** (Technion). You will build it over the semester, one milestone at a time. It
-starts with your project proposal from Week 1; later weeks add your ground, your agent
-and their tests.
+## Overview
 
-Course website: <https://technionaifluency.github.io/www/>
-(the [project page](https://technionaifluency.github.io/www/project/) describes the
-milestones; the [exercises page](https://technionaifluency.github.io/www/exercises/)
-has each week's slides).
+This project was developed for the Technion course
+00560413 - AI Fluency and Agentic Methods for Engineers.
 
-## Two branches
+The project investigates whether an AI agent can automatically
+generate and improve software test cases using feedback from
+a testing simulator.
 
-| Branch | What it is for |
-| --- | --- |
-| `develop` | Where you work. Every change starts here. |
-| `main` | What is finished. A change reaches `main` when you merge `develop` into it. |
+## Target functions
 
-Both start with an example in `about-me.md`: the lecturer's details. In Week 2 you put your
-own details in on `develop`, and your merge into `main` stops on that file: Git cannot
-choose between two versions of the same lines, so you choose.
+The project evaluates three Python functions:
 
-## What lives where
+- Shipping cost calculation
+- Parking fee calculation
+- Triangle classification
 
-| Path | What it is |
-| --- | --- |
-| `about-me.md` | Your name and faculty. |
-| `docs/project-proposal.md` | Your project proposal. It starts as the blank Week 1 template; replace it with your own. Keep the four section headings and the file name. |
-| `docs/disclosure.md` | Your AI-usage log: one line at the end of every exercise session. |
-| `tests/test_proposal.py` | Checks on the proposal and on `about-me.md` (see "The checks" below). Your own tests go in `tests/` too. |
-| `.github/workflows/ci.yml` | Tells GitHub to run the checks on every change to `main`. |
-| `pyproject.toml`, `uv.lock` | The Python project and its exact package versions, for `uv`. Commit both. |
-| `.gitignore` | Files Git must never record, `.env` (your secrets) first. |
+Each function has three deliberately introduced faulty
+implementations, giving a total of nine seeded bugs.
 
-## How to start (Week 2)
+## How the agent works
 
-The Week 2 exercise session walks through every step in VS Code.
+1. Gemini analyzes the target function's source code.
+2. The agent generates test cases in JSON format.
+3. The simulator validates and evaluates the tests.
+4. The evaluation results are returned to the agent.
+5. The agent attempts to improve the test suite.
+6. The best test suite is retained.
 
-1. **Fork this repository** to your own account. On the fork page, untick **Copy the
-   `main` branch only**: you need `develop` too. Keep the name `ai-fluency-project`.
-2. **Clone your fork** in VS Code, inside your Linux home folder (on Windows: in WSL,
-   never under `/mnt/c`).
-3. **Switch to `develop`.** Put your own name and faculty in `about-me.md`, copy in your
-   Week 1 proposal (`cp ~/my-project/docs/project-proposal.md docs/`), and add your W02
-   line at the end of `docs/disclosure.md`. Commit, and push `develop`.
-4. **Merge `develop` into `main`.** Keep your own lines in `about-me.md`, commit the
-   merge, and push `main`.
+The agent supports up to 20 tests per suite and 10 iterations.
 
-## The checks
+## Evaluation metrics
 
-| Check | When it runs | What it asks |
-| --- | --- | --- |
-| **Proposal structure** | every change on `main` | The proposal exists at `docs/project-proposal.md` and keeps its four section headings, and neither it nor `about-me.md` has merge-conflict markers left (`<<<<<<<`, `>>>>>>>`, or a line of exactly seven `=`, `=======`). |
-| **Proposal complete** | every change on `main` of your fork | No section of the proposal still has a `<!-- ... -->` placeholder. |
+- Mutation score
+- Statement coverage
+- Branch coverage
+- Number of valid and invalid tests
+- Execution time
 
-GitHub switches the checks off on a new fork: open your fork's **Actions** tab once and
-enable its workflows.
+## Installation
 
-A red check is information, not a punishment. Click **Details** next to it, scroll to
-the summary at the end of the log, and read the `FAILED` line: it names the file and the
-line to fix. On your laptop, `uv run pytest` runs both checks before you push.
+Install the project dependencies:
+
+```bash
+uv sync
+```
+
+Set the GEMINI_API_KEY environment variable using your
+Google AI Studio API key before running the AI agent.
+
+The default model is Gemini 3.1 Flash-Lite.
+The model can be configured through GEMINI_MODEL.
+
+## Running the simulator
+
+```bash
+uv run python -m simulator.evaluator examples/shipping_tests.json
+uv run python -m simulator.evaluator examples/parking_tests.json
+uv run python -m simulator.evaluator examples/triangle_tests.json
+```
+
+## Running the AI agent
+
+```bash
+uv run python -m agent.testing_agent --target shipping
+uv run python -m agent.testing_agent --target parking
+uv run python -m agent.testing_agent --target triangle
+```
+
+The test budget and iteration count can also be configured:
+
+```bash
+uv run python -m agent.testing_agent --target triangle --tests 5 --iterations 3
+```
+
+## Running the baselines
+
+```bash
+uv run python -m baselines.testing_baselines
+```
+
+## Running the experiments
+
+```bash
+uv run python -m experiments.repeat
+```
+
+This starts a new experiment batch and writes the results
+to experiments/final_results.json.
+
+Incomplete experiments can be retried using:
+
+```bash
+uv run python -m experiments.retry_incomplete
+```
+
+## Automated tests
+
+```bash
+uv run pytest
+```
+
+All 44 automated tests passed during final local verification.
+
+## Experimental results
+
+Five completed experiments were conducted for each target
+function using three tests per suite.
+
+| Function | Random | Boundary-value | AI agent |
+|---|---:|---:|---:|
+| Shipping | 0% | 100% | 80% |
+| Parking | 66.67% | 66.67% | 73.33% |
+| Triangle | 33.33% | 66.67% | 66.67% |
+| Average mutation score | 33.33% | 77.78% | 73.33% |
+
+The AI agent performed better than random testing overall.
+Boundary-value testing achieved the highest average mutation
+score, while the AI agent performed best on the parking function.
+
+Random testing and the AI agent used three evaluation rounds.
+The deterministic boundary-value baseline used one round.
+Both baselines used the reference implementations to calculate
+expected outputs.
+
+API failures were recorded, and incomplete experiments were
+retried. The final averages use completed runs.
+
+## Project structure
+
+- `simulator/` - Reference functions, mutants and evaluator
+- `agent/` - AI testing agent
+- `baselines/` - Traditional testing algorithms
+- `experiments/` - Experiment runners and results
+- `examples/` - JSON test suite examples
+- `tests/` - Automated tests
+- `docs/` - Project proposal and AI usage disclosure
+
+## Course information
+
+Course website:
+https://technionaifluency.github.io/www/
+
+Project documentation:
+https://technionaifluency.github.io/www/project/
+
+Development takes place on feature branches and develop.
+Completed changes are merged into main through pull requests.
